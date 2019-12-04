@@ -1,3 +1,16 @@
+<head>
+ 	<link rel="stylesheet" type="text/css" href="style.css">
+	<link href="https://fonts.googleapis.com/css?family=Bebas+Neue|Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+	<p>poop</p>
+
+</header>
+
 <h1>How to become a Professional Photographer</h1>
 
 <hr>
@@ -21,8 +34,13 @@
 <h2>Step Two: Obtain the Correct Equipment</h2>
 <p>Whether you chose a smartphone or a professional grade camera to take your shots, other pieces of equipment may greatly benefit you, depending on what kind of photography you would like to get into.</p>
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9XDQUpLKpaI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 <h2>Step Three: Learn your Camera</h2>
 <p>Before booking any photo sessions, you should know your device inside and out. Learn every feature and every quirk, so that you do not look unprofessional when you are fumbling around your camera. There are many YouTube videos on where you can find these tips and tricks, or just simply read the manual to your camera. 
+
+<br/>
+<img src="camera.jpg" height="533" width="800" alt="camera">
 
 <h2>Step Four: Learn to use Editing Software</h2>
 <p>There are many different types of software out there, with many different price ranges. Some software may require high monthly payments, however it is possible to get away with using free software when you are first starting out.
@@ -35,3 +53,11 @@
 
 <h2>Step Seven: Give your Clients What They Want</h2>
 <p>Remember that photography is a business, and while you my want to put your own personal flare on it, the client may not like it as much. If you give the client exactly what you want, they are most likely going to enjoy the product and recommend you to others.
+
+<footer>
+
+	<p>poop</p>
+
+</footer>
+
+</body>
