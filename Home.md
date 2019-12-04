@@ -40,8 +40,7 @@
 <h2>Step Three: Learn your Camera</h2>
 <p>Before booking any photo sessions, you should know your device inside and out. Learn every feature and every quirk, so that you do not look unprofessional when you are fumbling around your camera. There are many YouTube videos on where you can find these tips and tricks, or just simply read the manual to your camera. 
 
-<br/>
-<img src="camera.jpg" height="533" width="800" alt="camera">
+![](https://imgur.com/HAA5lyo)
 
 <h2>Step Four: Learn to use Editing Software</h2>
 <p>There are many different types of software out there, with many different price ranges. Some software may require high monthly payments, however it is possible to get away with using free software when you are first starting out.
