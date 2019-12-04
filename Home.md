@@ -7,7 +7,7 @@
 
 <header>
 
-	<h1>How to Become a Professional Photographer</h1>
+<h1>How to Become a Professional Photographer</h1>
 <h3>An Instruction Challenge for JOUR108</h3>
 
 </header>
