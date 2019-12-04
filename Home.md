@@ -56,7 +56,7 @@
 
 <footer>
 
-	<p>poop</p>
+<p>poop</p>
 
 </footer>
 
